@@ -11,3 +11,5 @@ socks5://62.210.91.185:1080
 socks5://91.199.137.21:10000
 socks5://121.169.46.116:1090
 socks5://92.43.166.54:1080
+vless://dd10d052-30f0-4ecf-8673-b3924211e28e@45.39.12.245:443?encryption=none&security=reality&sni=github.com&fp=chrome&pbk=qa5qwHN4mEpyt1Fky_NtVDjv9KWDvtdgUp8fq-O90RA&sid=466e5a5d7518c503&type=tcp&headerType=none#%D9%BE%D8%B1%D8%B3%D8%B1%D8%B9%D8%AA
+
