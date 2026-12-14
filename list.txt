@@ -15,3 +15,5 @@ vless://26122262-27ca-4d45-a439-634dcd4770bd@104.21.33.26:2087?security=tls&sni=
 vless://26122262-27ca-4d45-a439-634dcd4770bd@104.21.33.26:2087?security=tls&sni=bold-cell-5453.cloud11-c1e.workers.dev&type=ws&path=/&host=bold-cell-5453.cloud11-c1e.workers.dev&encryption=none#%20%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86%20server_6551
 vless://26122262-27ca-4d45-a439-634dcd4770bd@104.21.33.26:2087?security=tls&sni=test.clod1000000.workers.dev&type=ws&path=/&host=test.clod1000000.workers.dev&encryption=none#%20%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86%20server_6549
 vless://26122262-27ca-4d45-a439-634dcd4770bd@104.21.33.26:2087?security=tls&sni=bitter-smoke-1221.cloud5-d3c.workers.dev&type=ws&path=/&host=bitter-smoke-1221.cloud5-d3c.workers.dev&encryption=none#%20%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86%20server_6548
+socks://Og@100.102.246.124:1819#%D9%85%D9%88%D9%82%D8%AA%20%D8%B9%D8%A7%D9%84%DB%8C
+
