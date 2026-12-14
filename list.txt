@@ -9,3 +9,7 @@ socks://eTJzdFRRbmY6d2oyc052RHU@45.201.39.74:62000#%5BOpenRay%5D%20%F0%9F%87%B9%
 socks://dEI0dk43cVA6SjVyTTJ4TDk@103.248.150.238:42000#%5BOpenRay%5D%20%F0%9F%87%AF%F0%9F%87%B5JP-9
 socks://cGFaRk4zSkE6RUdKRHk1S2c@103.248.150.50:42000#%5BOpenRay%5D%20%F0%9F%87%AF%F0%9F%87%B5JP-60
 socks://OXRjakxwMlc6UlJXdFg2WFA@203.84.138.59:62000#%5BOpenRay%5D%20%F0%9F%87%AE%F0%9F%87%A9ID-39
+vless://26122262-27ca-4d45-a439-634dcd4770bd@104.21.33.26:2087?encryption=none&security=tls&sni=bitter-smoke-1221.cloud5-d3c.workers.dev&type=ws&host=bitter-smoke-1221.cloud5-d3c.workers.dev&path=%2F#%20%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86%20server_6548
+vless://26122262-27ca-4d45-a439-634dcd4770bd@104.21.33.26:2087?encryption=none&security=tls&sni=test.clod1000000.workers.dev&type=ws&host=test.clod1000000.workers.dev&path=%2F#%20%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86%20server_6549
+vless://26122262-27ca-4d45-a439-634dcd4770bd@104.21.33.26:2087?encryption=none&security=tls&sni=billowing-dew-00d2.cl2-421.workers.dev&type=ws&host=billowing-dew-00d2.cl2-421.workers.dev&path=%2F#%20%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86%20server_6550
+vless://26122262-27ca-4d45-a439-634dcd4770bd@104.21.33.26:2087?encryption=none&security=tls&sni=bold-cell-5453.cloud11-c1e.workers.dev&type=ws&host=bold-cell-5453.cloud11-c1e.workers.dev&path=%2F#%20%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86%20server_6551
