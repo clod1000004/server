@@ -1,10 +1,1 @@
-socks5://ks8783236c597:-D3s0GRfhYcd9Z4vaBy04ina@87.83.236.160:62000#%D9%BE%D8%B1%D8%B3%D8%B1%D8%B9%D8%AA
-vless://26122262-27ca-4d45-a439-634dcd4770bd@104.21.33.26:2087?security=tls&sni=billowing-dew-00d2.cl2-421.workers.dev&type=ws&path=/&host=billowing-dew-00d2.cl2-421.workers.dev&encryption=none#%20%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86%20server_6550
-vless://26122262-27ca-4d45-a439-634dcd4770bd@104.21.33.26:2087?security=tls&sni=bold-cell-5453.cloud11-c1e.workers.dev&type=ws&path=/&host=bold-cell-5453.cloud11-c1e.workers.dev&encryption=none#%20%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86%20server_6551
-vless://26122262-27ca-4d45-a439-634dcd4770bd@104.21.33.26:2087?security=tls&sni=test.clod1000000.workers.dev&type=ws&path=/&host=test.clod1000000.workers.dev&encryption=none#%20%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86%20server_6549
-vless://26122262-27ca-4d45-a439-634dcd4770bd@104.21.33.26:2087?security=tls&sni=bitter-smoke-1221.cloud5-d3c.workers.dev&type=ws&path=/&host=bitter-smoke-1221.cloud5-d3c.workers.dev&encryption=none#%20%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86%20server_6548
-socks5://JzufiJ62:75bPoRcB@216.132.114.27:62000#[OpenRay]%20%F0%9F%87%BA%F0%9F%87%B8US-82
-socks5://Tek2x6av:DJy1T0dt@144.225.47.161:42000#[OpenRay]%20%F0%9F%87%BA%F0%9F%87%B8US-65
-vless://1c71e423-c451-48da-95c8-43321ebb93cf@fearfully-tilt.cdn-content.com:443?encryption=none&security=tls&sni=fearfully-tilt.cdn-content.com&fp=chrome&type=ws&host=fearfully-tilt.cdn-content.com&path=%2Fws#Kansas%20City%20via%20CDN%201
-vless://1c71e423-c451-48da-95c8-43321ebb93cf@guessable-turnpikes.cdn-content.com:443?encryption=none&security=tls&sni=guessable-turnpikes.cdn-content.com&fp=chrome&type=ws&host=guessable-turnpikes.cdn-content.com&path=%2Fws#Kansas%20City%20via%20CDN%202
-
+vless://5f342e1f-14a8-4de4-99e2-fc01e887254c@31.57.46.230:443?encryption=none&security=reality&sni=github.com&fp=chrome&pbk=bvRbX-6I0WY4RQW5kWRfsXenvtI3Rq8Ycvl8y9UqjBo&sid=b375a0553fc1a3e1&type=tcp&headerType=none#%F0%9F%9A%80%20Marz%20%28test_10%29%20%5BVLESS%20-%20tcp%5D
