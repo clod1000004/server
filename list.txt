@@ -7,3 +7,5 @@ socks://Snp1ZmlKNjI6NzViUG9SY0I@216.132.114.27:62000#%5BOpenRay%5D%20%F0%9F%87%B
 socks://VGVrMng2YXY6REp5MVQwZHQ@144.225.47.161:42000#%5BOpenRay%5D%20%F0%9F%87%BA%F0%9F%87%B8US-65
 vless://1c71e423-c451-48da-95c8-43321ebb93cf@fearfully-tilt.cdn-content.com:443?encryption=none&security=tls&sni=fearfully-tilt.cdn-content.com&fp=chrome&type=ws&host=fearfully-tilt.cdn-content.com&path=%2Fws#Kansas%20City%20via%20CDN%201
 vless://1c71e423-c451-48da-95c8-43321ebb93cf@guessable-turnpikes.cdn-content.com:443?encryption=none&security=tls&sni=guessable-turnpikes.cdn-content.com&fp=chrome&type=ws&host=guessable-turnpikes.cdn-content.com&path=%2Fws#Kansas%20City%20via%20CDN%202
+vless://9b86348d-98f9-4947-9509-0f5996da8c10@46.8.231.61:443?encryption=none&security=reality&sni=github.com&fp=chrome&pbk=RLNMN6mf_CXwfUzQ_OAgzsb4sKQ9ROhospMspK52wEQ&sid=293f2d7a92b0cf2c&type=tcp&headerType=none#%D9%85%D9%88%D9%82%D8%AA%20%D8%B9%D8%A7%D9%84%DB%8C
+
