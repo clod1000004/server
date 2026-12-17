@@ -2,7 +2,7 @@ vless://26122262-27ca-4d45-a439-634dcd4770bd@104.21.33.26:2087?encryption=none&s
 vless://26122262-27ca-4d45-a439-634dcd4770bd@104.21.33.26:2087?encryption=none&security=tls&sni=test.clod1000000.workers.dev&type=ws&host=test.clod1000000.workers.dev&path=%2F#%D8%A7%DB%8C%D8%B1%D8%A7%D9%86%D8%B3%D9%84%202
 vless://26122262-27ca-4d45-a439-634dcd4770bd@104.21.33.26:2087?encryption=none&security=tls&sni=billowing-dew-00d2.cl2-421.workers.dev&type=ws&host=billowing-dew-00d2.cl2-421.workers.dev&path=%2F#%D8%A7%DB%8C%D8%B1%D8%A7%D9%86%D8%B3%D9%84%203
 vless://26122262-27ca-4d45-a439-634dcd4770bd@104.21.33.26:2087?encryption=none&security=tls&sni=bold-cell-5453.cloud11-c1e.workers.dev&type=ws&host=bold-cell-5453.cloud11-c1e.workers.dev&path=%2F#%D8%A7%DB%8C%D8%B1%D8%A7%D9%86%D8%B3%D9%84%204
-socks://VGVrMng2YXY6REp5MVQwZHQ@144.225.47.161:42000#%5BOpenRay%5D%20%F0%9F%87%BA%F0%9F%87%B8US-65
-socks://Snp1ZmlKNjI6NzViUG9SY0I@216.132.114.27:62000#%5BOpenRay%5D%20%F0%9F%87%BA%F0%9F%87%B8US-82
-socks://a3M4NzgzMjM2YzU5NzotRDNzMEdSZmhZY2Q5WjR2YUJ5MDRpbmE@87.83.236.160:62000#%D9%BE%D8%B1%D8%B3%D8%B1%D8%B9%D8%AA
+socks://VGVrMng2YXY6REp5MVQwZHQ@144.225.47.161:42000#%D9%85%D8%AE%D8%A7%D8%A8%D8%B1%D8%A7%D8%AA
+socks://a3M4NzgzMjM2YzU5NzotRDNzMEdSZmhZY2Q5WjR2YUJ5MDRpbmE@87.83.236.160:62000#%20%D9%85%D8%AE%D8%A7%D8%A8%D8%B1%D8%A7%D8%AA%20%D9%BE%D8%B1%D8%B3%D8%B1%D8%B9%D8%AA
 socks://Og@145.239.95.118:10084#%D9%87%D9%85%D8%B1%D8%A7%D9%87%20%D8%A7%D9%88%D9%84
+socks://Og@212.58.132.5:1080#%D9%85%D8%AE%D8%A7%D8%A8%D8%B1%D8%A7%D8%AA
