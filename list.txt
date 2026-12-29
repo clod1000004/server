@@ -1,5 +1,2 @@
 socks://Og@46.38.138.184:1080#%D9%85%D8%AE%D8%A7%D8%A8%D8%B1%D8%A7%D8%AA%20%D8%B9%D8%A7%D9%84%DB%8C
-socks://Og@57.128.231.218:1006#%D9%85%D8%AE%D8%A7%D8%A8%D8%B1%D8%A7%D8%AA%20
-socks://Og@57.128.231.218:1005#%D9%85%D8%AE%D8%A7%D8%A8%D8%B1%D8%A7%D8%AA%20
-vless://cc762291-9400-426b-893d-c946555e8686@45.12.19.163:8443?encryption=none&security=tls&sni=veylr.org&fp=chrome&alpn=http%2F1.1&type=ws&host=veylr.org&path=%2Fapi%2Fv2%2Fevents#%D9%85%D8%AE%D8%A7%D8%A8%D8%B1%D8%A7%D8%AA%20%D8%B9%D8%A7%D9%84%DB%8C
-vless://8e8aed49-cd8c-4673-9673-28f274a1f861@129.101.124.132:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=pro.fizdoc.ru&fp=firefox&pbk=eDY1YyoxhNWwBG3upVuAGL0XbaJTrRId_ZVktZDDfT4&sid=a1b2c3d4e5f6&spx=%2F&type=tcp&headerType=none&host=SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray#%D9%85%D8%AE%D8%A7%D8%A8%D8%B1%D8%A7%D8%AA%20%D8%B9%D8%A7%D9%84%DB%8C
+socks://Og@85.185.48.55:1080#%D9%85%D8%AE%D8%A7%D8%A8%D8%B1%D8%A7%D8%AA%20%D8%B9%D8%A7%D9%84%DB%8C
