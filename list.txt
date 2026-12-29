@@ -1,3 +1,4 @@
 socks://Og@46.38.138.184:1080#%D9%85%D8%AE%D8%A7%D8%A8%D8%B1%D8%A7%D8%AA%20%D8%B9%D8%A7%D9%84%DB%8C
 socks://Og@85.185.48.55:1080#%D9%85%D8%AE%D8%A7%D8%A8%D8%B1%D8%A7%D8%AA%20%D8%B9%D8%A7%D9%84%DB%8C
 socks://Og@5.78.181.0:9052#%D9%85%D8%AE%D8%A7%D8%A8%D8%B1%D8%A7%D8%AA%20%D8%B9%D8%A7%D9%84%DB%8C
+vless://f114bfb2-2df6-43e0-9c70-1d3f1a1e7bf3@95.182.92.169:443?encryption=none&security=reality&sni=github.com&fp=chrome&pbk=99T3Oukdk2ET92_Yk4h3ipLaylLkkfhSVz6Pq7m7sDQ&sid=39c1920536a31239&type=tcp&headerType=none#%D9%85%D9%88%D9%82%D8%AA%20%D8%B4%D8%A8%D8%A7%D9%86%D9%87
